@@ -1,0 +1,36 @@
+[
+  {
+    "name": "Tachiyomi: Yawaraka Spirits",
+    "pkg": "local.customext.ja.yawaspi",
+    "apk": "local.customext.ja.yawaspi-v1.6.1.apk",
+    "lang": "ja",
+    "code": 1,
+    "version": "1.6.1",
+    "nsfw": 0,
+    "sources": [
+      {
+        "name": "Yawaraka Spirits",
+        "lang": "ja",
+        "id": 5599159091211044622,
+        "baseUrl": "https://yawaspi.com"
+      }
+    ]
+  },
+  {
+    "name": "Tachiyomi: Movie Nerds",
+    "pkg": "local.customext.ja.mnerds",
+    "apk": "local.customext.ja.mnerds-v1.6.1.apk",
+    "lang": "ja",
+    "code": 1,
+    "version": "1.6.1",
+    "nsfw": 0,
+    "sources": [
+      {
+        "name": "Movie Nerds",
+        "lang": "ja",
+        "id": 77663213380694954,
+        "baseUrl": "https://m-nerds.com"
+      }
+    ]
+  }
+]
